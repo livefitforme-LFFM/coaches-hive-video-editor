@@ -1,0 +1,19 @@
+{
+  "name": "coaches-hive",
+  "owner": {
+    "name": "Coach Liam, Live Fit For Me",
+    "url": "https://github.com/livefitforme-LFFM"
+  },
+  "metadata": {
+    "description": "Coaches Hive plugins for Claude Code: the AI Video Editor employee (Hive Cut), built on HyperFrames."
+  },
+  "plugins": [
+    {
+      "name": "video-editor",
+      "source": "./",
+      "description": "Coaches Hive AI Video Editor: edits your talking-head clips into finished shorts, reels and YouTube videos. Auto cuts, captions, zooms, text, b-roll, sound, your brand. Renders on your computer with HyperFrames.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

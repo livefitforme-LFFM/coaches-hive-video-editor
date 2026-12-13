@@ -1,0 +1,24 @@
+{
+  "name": "video-editor",
+  "version": "1.0.0",
+  "description": "The Coaches Hive AI Video Editor employee for Claude Code, built on HeyGen HyperFrames. Drop in a talking-head clip: it cuts the pauses, filler words and retakes, adds captions, zooms, text, b-roll, sound and your brand, and renders a finished short or YouTube video on your own computer. Never uploads footage, never posts.",
+  "author": {
+    "name": "Coach Liam, Live Fit For Me",
+    "url": "https://github.com/livefitforme-LFFM"
+  },
+  "homepage": "https://github.com/livefitforme-LFFM/coaches-hive-video-editor",
+  "repository": "https://github.com/livefitforme-LFFM/coaches-hive-video-editor",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "video-editing",
+    "captions",
+    "shorts",
+    "reels",
+    "tiktok",
+    "youtube",
+    "hyperframes",
+    "coaches",
+    "coaches-hive"
+  ]
+}
